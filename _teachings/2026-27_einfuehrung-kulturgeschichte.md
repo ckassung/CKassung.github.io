@@ -89,11 +89,14 @@ schedule:
         url: https://moodle.hu-berlin.de/mod/resource/view.php?id=5576907
   - week: 8
     date: 1.12.2026
-    topic: Quellen (2)
+    topic: "Quellen (2)<br />Achtung: VL fällt aus, bitte angegebene Texte
+lesen"
     description: Archive&#58; Oranienburg/Umwelt
     materials:
       - name: "Weber, Heike u.a. (2024): Altlasten als (industrie)kulturelles Erbe? In: Technikgeschichte 91, S. 339–353."
         url: https://moodle.hu-berlin.de/mod/resource/view.php?id=5497966
+      - name: "Cubasch, Alwin/Kassung, Christian (2026): Remixing Oranienburg. In: ACM, forthcoming."
+        url: https://moodle.hu-berlin.de/mod/resource/view.php?id=5581631
   - week: 9
     date: 8.12.2026
     topic: Quellen (3)
