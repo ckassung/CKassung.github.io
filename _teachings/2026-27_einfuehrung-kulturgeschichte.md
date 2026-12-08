@@ -104,6 +104,10 @@ lesen"
     materials:
       - name: "Axster, Felix (2014): Koloniales Spektakel in 9x14. Bielefeld: transcript Verlag."
         url: https://moodle.hu-berlin.de/mod/resource/view.php?id=5497972
+      - name: "Skript zur Vorlesung"
+        url: https://moodle.hu-berlin.de/mod/resource/view.php?id=5590180
+      - name: "Bilder zur Vorlesung"
+        url: https://moodle.hu-berlin.de/mod/resource/view.php?id=5590176
   - week: 10
     date: 15.12.2026
     topic: Quellen (4)
@@ -124,7 +128,7 @@ lesen"
   - week: 13
     date: 19.1.2027
     topic: Strukturen (3)
-    description: Gleichzeitigkeit des Ungleichzeitigen
+    description: Gleichzeitigkeit des Ungleichzeitigen/Agency
   - week: 14
     date: 26.1.2027
     topic: Strukturen (4)
